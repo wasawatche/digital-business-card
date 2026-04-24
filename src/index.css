@@ -1,0 +1,43 @@
+* {
+    font-family: Inter, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    background-color: #23252C;
+}
+
+main {
+    display: grid;
+    align-items: center;
+    place-items: center;
+    background-color: #1A1B21;
+    width: 50vw;
+    height: 100vh;
+}
+
+header {
+    display: flexbox;
+    align-items: center;
+}
+
+.name {
+    color: white;
+    text-align: center;
+}
+
+.role {
+    color: #F3BF99;
+    text-align: center;
+}
+
+.url {
+    color: #F5F5F5;
+    text-align: center;
+}
+
+.profile-pic {
+    width: 19.813rem;
+}
