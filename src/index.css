@@ -1,5 +1,6 @@
 * {
     font-family: Inter, sans-serif;
+    color: #FFFFFF;
 }
 
 body {
@@ -11,10 +12,10 @@ body {
 
 main {
     display: grid;
-    align-items: center;
+    justify-content: center;
     place-items: center;
     background-color: #1A1B21;
-    width: 50vw;
+    width: 19.813rem;
     height: 100vh;
 }
 
@@ -24,7 +25,6 @@ header {
 }
 
 .name {
-    color: white;
     text-align: center;
 }
 
@@ -40,4 +40,44 @@ header {
 
 .profile-pic {
     width: 19.813rem;
+}
+
+.contacts {
+    display: flex;
+    justify-content: center;
+    gap: 17px;
+}
+
+.email-button {
+    color: #374151;
+    font-size: 0.875rem;
+    font-weight: 300;
+    padding: 9px 28.5px;
+    border-radius: 6px;
+    border-color: #D1D5DB;
+    background-color: #FFFFFF;
+    box-shadow: none;
+    outline: none;
+}
+
+.linkedin-button {
+    font-size: 0.875rem;
+    font-weight: 300;
+    padding: 9px 18px;
+    border-radius: 6px;
+    background-color: #5093E2;
+    box-shadow: none;
+    outline: none;
+}
+
+.paragraph {
+    padding: 24px 34px 24px 36px;
+}
+
+.title {
+    font-size: 1rem;
+}
+
+.description {
+    font-size: 0.634rem;
 }

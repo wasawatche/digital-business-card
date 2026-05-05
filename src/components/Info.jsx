@@ -5,6 +5,10 @@ export default function Info() {
             <h1 className="name">John Doe</h1>
             <p className="role">Software Engineer</p>
             <p className="url">johndoe.website</p>
+            <div className="contacts">
+                <button className="email-button">Email</button>
+                <button className="linkedin-button">LinkedIn</button>
+            </div>
         </header>
     )
 }
