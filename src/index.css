@@ -1,51 +1,61 @@
 * {
     font-family: Inter, sans-serif;
     color: #FFFFFF;
+    margin: 0;
 }
 
 body {
-    display: flex;
+    display: grid;
     justify-content: center;
-    margin: 0;
+    place-items: center;
+    height: 100vh;
     background-color: #23252C;
 }
 
 main {
     display: grid;
-    justify-content: center;
-    place-items: center;
+    grid-template-rows: auto 1fr auto;
     background-color: #1A1B21;
     width: 19.813rem;
-    height: 100vh;
+    height: 48.75rem;
+    border-radius: 10px;
 }
 
 header {
-    display: flexbox;
+    display: grid;
     align-items: center;
 }
 
 .name {
     text-align: center;
+    font-size: 1.563rem;
+    margin-top: 21px;
 }
 
 .role {
     color: #F3BF99;
     text-align: center;
+    font-size: 0.8rem;
+    margin-top: 6.19px;
 }
 
 .url {
     color: #F5F5F5;
     text-align: center;
+    font-size: 0.64rem;
+    margin-top: 8.81px;
 }
 
 .profile-pic {
     width: 19.813rem;
+    border-radius: 10px 10px 0 0;
 }
 
 .contacts {
     display: flex;
     justify-content: center;
     gap: 17px;
+    margin-top: 15px;
 }
 
 .email-button {
@@ -70,8 +80,12 @@ header {
     outline: none;
 }
 
-.paragraph {
-    padding: 24px 34px 24px 36px;
+.about {
+    padding: 33px 36px 0 38.29px;
+}
+
+.interests {
+    padding: 0 26px 0 38.29px;
 }
 
 .title {
@@ -80,4 +94,11 @@ header {
 
 .description {
     font-size: 0.634rem;
+}
+
+footer {
+    margin-top: 24px;
+    height: 4rem;
+    border-radius: 0 0 10px 10px;
+    background-color: #161619;
 }
