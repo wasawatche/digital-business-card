@@ -1,6 +1,5 @@
 * {
     font-family: Inter, sans-serif;
-    color: #FFFFFF;
     margin: 0;
 }
 
@@ -27,6 +26,7 @@ header {
 }
 
 .name {
+    color: #FFFFFF;
     text-align: center;
     font-size: 1.563rem;
     margin-top: 21px;
@@ -54,30 +54,52 @@ header {
 .contacts {
     display: flex;
     justify-content: center;
-    gap: 17px;
+    gap: 16px;
     margin-top: 15px;
 }
 
 .email-button {
-    color: #374151;
-    font-size: 0.875rem;
-    font-weight: 300;
-    padding: 9px 28.5px;
+    padding: 9px 28.5px 9px 26.5px;
     border-radius: 6px;
     border-color: #D1D5DB;
     background-color: #FFFFFF;
     box-shadow: none;
     outline: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.email-button span {
+    color: #374151;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.email-icon {
+    color: #1E1F26;
+    font-size: 1rem;
 }
 
 .linkedin-button {
-    font-size: 0.875rem;
-    font-weight: 300;
-    padding: 9px 18px;
+    padding: 9px 18px 9px 16px;
     border-radius: 6px;
     background-color: #5093E2;
     box-shadow: none;
     outline: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.linkedin-icon {
+    color: white;
+}
+
+.linkedin-button span {
+    color: white;
+    font-size: 0.875rem;
+    font-weight: 500;
 }
 
 .about {
@@ -89,10 +111,12 @@ header {
 }
 
 .title {
+    color: #F5F5F5;
     font-size: 1rem;
 }
 
 .description {
+    color: #DCDCDC;
     font-size: 0.634rem;
 }
 
@@ -101,4 +125,13 @@ footer {
     height: 4rem;
     border-radius: 0 0 10px 10px;
     background-color: #161619;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+
+.footer-icon {
+    color: #918E9B;
+    font-size: 1.563rem;
 }

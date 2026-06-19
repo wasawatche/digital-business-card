@@ -26,4 +26,4 @@ dist-ssr
 # AI related
 .agents
 .ponytail
-skills-lock.json
+.opencode

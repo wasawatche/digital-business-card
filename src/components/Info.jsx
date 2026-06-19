@@ -1,3 +1,6 @@
+import { HiMail } from "react-icons/hi";
+import { IoLogoLinkedin } from "react-icons/io5";
+
 export default function Info() {
     return (
         <header>
@@ -6,8 +9,14 @@ export default function Info() {
             <p className="role">Software Engineer</p>
             <p className="url">johndoe.website</p>
             <div className="contacts">
-                <button className="email-button">Email</button>
-                <button className="linkedin-button">LinkedIn</button>
+                <button className="email-button">
+                    <HiMail className="email-icon"/>
+                    <span>Email</span>
+                </button>
+                <button className="linkedin-button">
+                    <IoLogoLinkedin className="linkedin-icon"/>
+                    <span>LinkedIn</span>
+                </button>
             </div>
         </header>
     )
